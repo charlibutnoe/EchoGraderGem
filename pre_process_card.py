@@ -18,7 +18,7 @@ def get_processed_echoes(image_path):
     y2 = int(height*0.98)
     y1 = int(height*0.61)
     x1 = int(width*0.01)
-    x2 = width//5 
+    x2 = width//5 +10
     stride = int((width*0.98)/5)
     echoes = []
 
