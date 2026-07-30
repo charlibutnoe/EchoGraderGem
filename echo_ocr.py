@@ -1,0 +1,110 @@
+from paddleocr import PaddleOCR
+from pre_process_card import get_processed_echoes
+import re
+
+# Standard valid stat names in Wuthering Waves for fuzzy matching / validation
+VALID_STAT_NAMES = [
+    "Crit. DMG", "Crit. Rate", "ATK", "HP", "DEF", "Energy Regen",
+    "Glacio DMG Bonus", "Fusion DMG Bonus", "Electro DMG Bonus",
+    "Aero DMG Bonus", "Spectro DMG Bonus", "Havoc DMG Bonus",
+    "Resonance Skill DMG Bonus", "Resonance Liberation DMG Bonus",
+    "Basic Attack DMG Bonus", "Heavy Attack DMG Bonus", "Healing Bonus"
+]
+
+def clean_token(token):
+    """
+    Strips noise symbols (+, X, leading/trailing punctuation) from OCR tokens.
+    """
+    # Remove leading + or X (e.g. "+ ATK" -> "ATK", "XATK" -> "ATK", "X" -> "")
+    cleaned = re.sub(r'^[+\sX]+', '', token)
+    # Remove trailing garbage
+    cleaned = cleaned.strip()
+    return cleaned
+
+def is_number(s):
+    """Returns True if string is a float or percentage value."""
+    # Strip any stray symbols before checking
+    s_clean = s.replace("%", "").replace("+", "").strip()
+    try:
+        float(s_clean)
+        return True
+    except ValueError:
+        return False
+
+def has_english_letter(s):
+    """Returns True if string contains valid ASCII letters."""
+    return any(char.isascii() and char.isalpha() for char in s)
+
+def ocr_parse(raw_text_list, echo_index=0):
+    """
+    Parses OCR output with sanitization and game-rule enforcement.
+    """
+    if not raw_text_list:
+        return []
+
+    # 1. Clean up tokens (remove '+', 'X', etc.)
+    cleaned_tokens = []
+    for token in raw_text_list:
+        c = clean_token(token)
+        if c:  # Keep non-empty strings
+            cleaned_tokens.append(c)
+
+    # 2. Skip leading garbage/icons until we hit actual English text
+    start_idx = 0
+    while start_idx < len(cleaned_tokens) and not has_english_letter(cleaned_tokens[start_idx]):
+        start_idx += 1
+    
+    clean_list = cleaned_tokens[start_idx:]
+
+    # 3. Separate into Labels and Values
+    stat_names = []
+    stat_values = []
+
+    for token in clean_list:
+        if is_number(token):
+            stat_values.append(token)
+        elif token in ["Bonus", "DMG Bonus"] and stat_names:
+            # Rejoin multi-line label splits
+            stat_names[-1] = f"{stat_names[-1]} {token}"
+        elif has_english_letter(token):
+            stat_names.append(token)
+
+    # 4. Pair labels and values
+    parsed_stats = []
+    for stat, val in zip(stat_names, stat_values):
+        parsed_stats.append({"stat": stat, "value": val})
+
+    # 5. HARDCODED GAME RULE ENFORCEMENT FOR SECONDARY MAIN STAT (Position Index 1)
+    if len(parsed_stats) >= 2:
+        second_stat = parsed_stats[1]
+        val_str = second_stat["value"]
+
+        # 4-Cost Echo (Secondary stat is ALWAYS flat ATK: 150)
+        if val_str in ["150", "150.0"]:
+            second_stat["stat"] = "ATK"
+
+        # 3-Cost Echo (Secondary stat is ALWAYS flat ATK: 100)
+        elif val_str in ["100", "100.0"]:
+            second_stat["stat"] = "ATK"
+
+        # 1-Cost Echo (Secondary stat is ALWAYS flat HP: 2280)
+        elif val_str in ["2280", "2280.0"]:
+            second_stat["stat"] = "HP"
+
+    return parsed_stats
+
+
+# --- RUNNING OCR PIPELINE ---
+ocr = PaddleOCR(lang="en")
+#echoes = get_processed_echoes("test_card.jpeg")
+echoes = get_processed_echoes("./test_cards/card1.jpeg")
+
+for i, echo in enumerate(echoes):
+    print(f"\n====== Echo {i+1} ======")
+    result = ocr.predict(echo)
+    raw_texts = result[0]['rec_texts']
+    
+    structured_data = ocr_parse(raw_texts)
+    
+    for item in structured_data:
+        print(f"  • {item['stat']}: {item['value']}")
