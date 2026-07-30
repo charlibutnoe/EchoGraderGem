@@ -78,5 +78,5 @@ def main():
 
 if __name__ == "__main__":
     #main()
-    for i in range(38):
+    for i in range(50):
         print(get_character_name(f"./test_cards/card{i+1}.jpeg"))
