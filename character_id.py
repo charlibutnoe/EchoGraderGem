@@ -2,6 +2,7 @@
 import cv2
 import re
 from paddleocr import PaddleOCR
+from pre_process_card import preprocess_for_ocr
 
 
 """
@@ -27,12 +28,12 @@ def get_character_name(image_path, ocr_engine=None):
     height, width, _ = img.shape
 
     #hard code the top left coordinates for the character name identification
-    x1 = int(width*0.01) #left corner
-    x2 = int(width*0.4)
+    x1 = 0#left corner
+    x2 = int(width*0.35)
     y1 = int(height*0.02)
     y2 = int(height*0.08)
 
-    name_crop = img[y1:y2,x1:x2]
+    name_crop = preprocess_for_ocr(img[y1:y2,x1:x2])
     #cv2.imwrite("test_name_crop.png", name_crop)
     result = ocr_engine.predict(name_crop)
     if not result or not result[0] or 'rec_texts' not in result[0]:
@@ -40,6 +41,7 @@ def get_character_name(image_path, ocr_engine=None):
     data_text = result[0]['rec_texts']
     for token in data_text:
         clean_name = re.sub(r'(?i)\s*(?:L?V\.?|LEVEL)?\s*\d+', '', token).strip()
+        clean_name = clean_name.strip(' .,;:!-')
         if clean_name:
             return clean_name
 
@@ -57,8 +59,8 @@ def main():
     height, width, _ = img.shape
 
     #hard code the top left coordinates for the character name identification
-    x1 = int(width*0.01) #left corner
-    x2 = int(width*0.4)
+    x1 = 0 #left corner
+    x2 = int(width*0.3)
     y1 = int(height*0.02)
     y2 = int(height*0.08)
     character_name_box = [x1,x2,y1,y2]
@@ -76,5 +78,5 @@ def main():
 
 if __name__ == "__main__":
     #main()
-    for i in range(10):
+    for i in range(38):
         print(get_character_name(f"./test_cards/card{i+1}.jpeg"))
