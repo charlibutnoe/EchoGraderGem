@@ -25,6 +25,8 @@ def clean_token(token):
     """
     # Remove leading + or X (e.g. "+ ATK" -> "ATK", "XATK" -> "ATK", "X" -> "")
     cleaned = re.sub(r'^[*+\sX]+', '', token)
+    #space normalizer so collapsed period-joined words are separated before label matching
+    cleaned = re.sub(r'([a-zA-Z]+)\.([a-zA-Z]+)', r'\1. \2', cleaned)
     # Remove trailing garbage
     cleaned = cleaned.strip()
     return cleaned
@@ -139,7 +141,7 @@ def main():
     # --- RUNNING OCR PIPELINE ---
     ocr = PaddleOCR(lang="en")
     #echoes = get_processed_echoes("test_card.jpeg")
-    echoes = get_processed_echoes("./test_cards/card4.jpeg")
+    echoes = get_processed_echoes("./test_cards/card1.jpeg")
 
     for i, echo in enumerate(echoes):
         print(f"\n====== Echo {i+1} ======")
@@ -160,7 +162,30 @@ def batch_test(l):
         if not echoes:
             print(f"[-] Could not process card at: {filename}")
             continue
-        print(f"\n====== Card{j+1} ======")
+        print(f"\n++++++ Card{j+1} ++++++")
+        for i, echo in enumerate(echoes):
+            print(f"\n====== Echo {i+1} ======")
+            result = ocr.predict(echo)
+            raw_texts = result[0]['rec_texts']
+            #print(raw_texts)
+            
+            structured_data = ocr_parse(raw_texts)
+            
+            for item in structured_data:
+                print(f"  • {item['stat']}: {item['value']}")
+
+def range_test(start, end):
+    if end < start:
+        print("wrong range indices!")
+        return
+    ocr = PaddleOCR(lang="en")
+    for j in range(start, end+1):
+        filename = f"./test_cards/card{j}.jpeg"
+        echoes = get_processed_echoes(filename)
+        if not echoes:
+            print(f"[-] Could not process card at: {filename}")
+            continue
+        print(f"\n++++++ Card{j} ++++++")
         for i, echo in enumerate(echoes):
             print(f"\n====== Echo {i+1} ======")
             result = ocr.predict(echo)
@@ -173,5 +198,6 @@ def batch_test(l):
                 print(f"  • {item['stat']}: {item['value']}")
 
 if __name__ == "__main__":
-    main()
-    #batch_test(38)
+    #main()
+    #batch_test(40)
+    range_test(41,50)
