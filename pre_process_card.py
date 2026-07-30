@@ -8,10 +8,10 @@ def preprocess_for_ocr(crop):
     return brightened
 
 def get_processed_echoes(image_path):
-    img = cv2.imread("test_card.jpeg")
+    img = cv2.imread(image_path)
     if img is None:
         print("Image failed to load")
-        exit()
+        return []
     height, width, _ = img.shape
 
     y2 = int(height*0.98)
@@ -27,10 +27,14 @@ def get_processed_echoes(image_path):
         echo_processed = preprocess_for_ocr(echo)
         echoes.append(echo_processed)
         #cv2.imwrite(f"echo{i+1}_processed.png", echo_processed)
-        print(x1, y1, x2, y2)
-        print(echo.shape)
+        #print(x1, y1, x2, y2)
+        #print(echo.shape)
         x1 += stride
         x2 += stride
 
+    return echoes
 
+if __name__ == "__main__":
+    test_echoes = get_processed_echoes("test_card.jpeg")
+    print(f"Successfully processed {len(test_echoes)} test crops.")    
 
