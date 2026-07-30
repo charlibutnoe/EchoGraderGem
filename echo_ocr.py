@@ -11,6 +11,14 @@ VALID_STAT_NAMES = [
     "Basic Attack DMG Bonus", "Heavy Attack DMG Bonus", "Healing Bonus"
 ]
 
+ocr = None
+
+def _get_ocr_engine():
+    global ocr
+    if ocr is None:
+        ocr = PaddleOCR(lang="en")
+    return ocr
+
 def clean_token(token):
     """
     Strips noise symbols (+, X, leading/trailing punctuation) from OCR tokens.
@@ -93,18 +101,46 @@ def ocr_parse(raw_text_list, echo_index=0):
 
     return parsed_stats
 
+# ---PUBLIC API FUNCTION ---
+def card_to_stats(image_path):
+    """
+    Primary entry point for external modules (e.g. grader.py).
+    Takes a build card image path and returns structured stat data for all 5 Echoes.
+    """    
+    engine = _get_ocr_engine()
+    echo_crops = get_processed_echoes(image_path)
+    if not echo_crops:
+        print(f"[-] Error: Could not process image at '{image_path}'")
+        return []   
+    card_data = []
+    for i, crop in enumerate(echo_crops):
+        result = engine.predict(crop)
+        raw_texts = result[0]['rec_texts'] if result and result[0] else []
+        echo_stats = ocr_parse(raw_texts)
+        
+        card_data.append({
+            "echo_index": i + 1,
+            "stats": echo_stats
+        })
 
-# --- RUNNING OCR PIPELINE ---
-ocr = PaddleOCR(lang="en")
-#echoes = get_processed_echoes("test_card.jpeg")
-echoes = get_processed_echoes("./test_cards/card1.jpeg")
+    return card_data 
 
-for i, echo in enumerate(echoes):
-    print(f"\n====== Echo {i+1} ======")
-    result = ocr.predict(echo)
-    raw_texts = result[0]['rec_texts']
-    
-    structured_data = ocr_parse(raw_texts)
-    
-    for item in structured_data:
-        print(f"  • {item['stat']}: {item['value']}")
+
+def main():
+    # --- RUNNING OCR PIPELINE ---
+    ocr = PaddleOCR(lang="en")
+    #echoes = get_processed_echoes("test_card.jpeg")
+    echoes = get_processed_echoes("./test_cards/card9.jpeg")
+
+    for i, echo in enumerate(echoes):
+        print(f"\n====== Echo {i+1} ======")
+        result = ocr.predict(echo)
+        raw_texts = result[0]['rec_texts']
+        
+        structured_data = ocr_parse(raw_texts)
+        
+        for item in structured_data:
+            print(f"  • {item['stat']}: {item['value']}")
+
+if __name__ == "__main__":
+    main()
