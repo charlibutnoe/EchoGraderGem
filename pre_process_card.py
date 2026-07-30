@@ -1,0 +1,36 @@
+import cv2
+
+def preprocess_for_ocr(crop):
+    greyscale = cv2.cvtColor(crop, cv2.COLOR_BGR2GRAY)
+    upscaled = cv2.resize(greyscale, (0,0), fx=2.0,fy=2.0, interpolation=cv2.INTER_CUBIC) 
+    brightened = cv2.convertScaleAbs(upscaled, alpha=1.4, beta=-15)
+
+    return brightened
+
+def get_processed_echoes(image_path):
+    img = cv2.imread("test_card.jpeg")
+    if img is None:
+        print("Image failed to load")
+        exit()
+    height, width, _ = img.shape
+
+    y2 = int(height*0.98)
+    y1 = int(height*0.61)
+    x1 = int(width*0.01)
+    x2 = width//5 
+    stride = int((width*0.98)/5)
+    echoes = []
+
+    for i in range(5):
+        echo = img[y1:y2, x1:x2]
+        #cv2.imwrite(f"echo{i+1}_original.png", echo)    
+        echo_processed = preprocess_for_ocr(echo)
+        echoes.append(echo_processed)
+        #cv2.imwrite(f"echo{i+1}_processed.png", echo_processed)
+        print(x1, y1, x2, y2)
+        print(echo.shape)
+        x1 += stride
+        x2 += stride
+
+
+
