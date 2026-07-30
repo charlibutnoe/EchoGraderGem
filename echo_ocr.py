@@ -24,7 +24,7 @@ def clean_token(token):
     Strips noise symbols (+, X, leading/trailing punctuation) from OCR tokens.
     """
     # Remove leading + or X (e.g. "+ ATK" -> "ATK", "XATK" -> "ATK", "X" -> "")
-    cleaned = re.sub(r'^[+\sX]+', '', token)
+    cleaned = re.sub(r'^[*+\sX]+', '', token)
     # Remove trailing garbage
     cleaned = cleaned.strip()
     return cleaned
@@ -42,6 +42,14 @@ def is_number(s):
 def has_english_letter(s):
     """Returns True if string contains valid ASCII letters."""
     return any(char.isascii() and char.isalpha() for char in s)
+
+def is_valid_label_part(token):
+    """
+    Checks if a token matches or is part of a valid stat name.
+    """
+    if token in ["Bonus", "DMG Bonus"]:
+        return True
+    return any(token in stat or stat in token for stat in VALID_STAT_NAMES)
 
 def ocr_parse(raw_text_list, echo_index=0):
     """
@@ -63,6 +71,7 @@ def ocr_parse(raw_text_list, echo_index=0):
         start_idx += 1
     
     clean_list = cleaned_tokens[start_idx:]
+    clean_list = [v for v in clean_list if len(v.strip()) > 1]
 
     # 3. Separate into Labels and Values
     stat_names = []
@@ -74,7 +83,7 @@ def ocr_parse(raw_text_list, echo_index=0):
         elif token in ["Bonus", "DMG Bonus"] and stat_names:
             # Rejoin multi-line label splits
             stat_names[-1] = f"{stat_names[-1]} {token}"
-        elif has_english_letter(token):
+        elif is_valid_label_part(token):
             stat_names.append(token)
 
     # 4. Pair labels and values
@@ -130,17 +139,39 @@ def main():
     # --- RUNNING OCR PIPELINE ---
     ocr = PaddleOCR(lang="en")
     #echoes = get_processed_echoes("test_card.jpeg")
-    echoes = get_processed_echoes("./test_cards/card10.jpeg")
+    echoes = get_processed_echoes("./test_cards/card4.jpeg")
 
     for i, echo in enumerate(echoes):
         print(f"\n====== Echo {i+1} ======")
         result = ocr.predict(echo)
         raw_texts = result[0]['rec_texts']
+        print(raw_texts)
         
         structured_data = ocr_parse(raw_texts)
         
         for item in structured_data:
             print(f"  • {item['stat']}: {item['value']}")
 
+def batch_test(l):
+    ocr = PaddleOCR(lang="en")
+    for j in range(l):
+        filename = f"./test_cards/card{j+1}.jpeg"
+        echoes = get_processed_echoes(filename)
+        if not echoes:
+            print(f"[-] Could not process card at: {filename}")
+            continue
+        print(f"\n====== Card{j+1} ======")
+        for i, echo in enumerate(echoes):
+            print(f"\n====== Echo {i+1} ======")
+            result = ocr.predict(echo)
+            raw_texts = result[0]['rec_texts']
+            #print(raw_texts)
+            
+            structured_data = ocr_parse(raw_texts)
+            
+            for item in structured_data:
+                print(f"  • {item['stat']}: {item['value']}")
+
 if __name__ == "__main__":
     main()
+    #batch_test(38)
