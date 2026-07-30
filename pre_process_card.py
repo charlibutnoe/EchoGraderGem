@@ -4,8 +4,9 @@ def preprocess_for_ocr(crop):
     greyscale = cv2.cvtColor(crop, cv2.COLOR_BGR2GRAY)
     upscaled = cv2.resize(greyscale, (0,0), fx=2.0,fy=2.0, interpolation=cv2.INTER_CUBIC) 
     brightened = cv2.convertScaleAbs(upscaled, alpha=1.4, beta=-15)
+    output =cv2.cvtColor(brightened, cv2.COLOR_GRAY2BGR)
 
-    return brightened
+    return output
 
 def get_processed_echoes(image_path):
     img = cv2.imread(image_path)
