@@ -130,7 +130,7 @@ def main():
     # --- RUNNING OCR PIPELINE ---
     ocr = PaddleOCR(lang="en")
     #echoes = get_processed_echoes("test_card.jpeg")
-    echoes = get_processed_echoes("./test_cards/card9.jpeg")
+    echoes = get_processed_echoes("./test_cards/card10.jpeg")
 
     for i, echo in enumerate(echoes):
         print(f"\n====== Echo {i+1} ======")
