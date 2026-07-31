@@ -19,6 +19,8 @@ The project follows a modular design pattern where each stage of processing is i
 | `pre_process_card.py` | Handles image loading, slicing card columns into individual Echo crops, upscaling, and contrast adjustment. |
 | `echo_ocr.py` | Core statistical extraction pipeline. Lazy-loads PaddleOCR, sanitizes OCR token streams, handles multi-line stat labels, and applies game-rule fallbacks. |
 | `character_id.py` | Header parsing module. Extracts character names using relative coordinate cropping and dynamically strips level metadata (`LV.90`). |
+| `mapper.py` | clean and process the ocr pipeline's output for scoring/data analysis |
+| `main.py` | where everything comes together- playground/debugging center |
 
 ---
 
@@ -35,10 +37,4 @@ The project follows a modular design pattern where each stage of processing is i
 
 ## 🚀 Quickstart
 
-### Extract Echo Stats
-```python
-from echo_ocr import card_to_stats
-
-# Returns a list of structured stat dictionaries for all 5 Echoes
-echo_data = card_to_stats("./test_cards/card1.jpeg")
-print(echo_data)
+### WIP
