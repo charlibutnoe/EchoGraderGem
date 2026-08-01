@@ -9,7 +9,6 @@ MAX_SCORE_COST_INDEX_MAP = {
     4: 2,
 }
 
-
 def load_weights():
     #load cnWeights.json into a python dic and return it. 
     with open("./extract/cnWeights_extracted.json", "r") as w:
@@ -42,6 +41,47 @@ def main_stat_scorer(main_stat_dict, cost, mainstat_weights):
     unnormalized_main_stat_score = main_stat_value * statistical_weight
     return unnormalized_main_stat_score
 
+def substat_scorer(substats_list, secondary_flat_stat, substat_weights):
+    running_score = 0.0
+    if secondary_flat_stat:
+        sec_flat_name = secondary_flat_stat.get("stat", "")
+        sec_flat_value = secondary_flat_stat.get("value", 0.0)
+        corresponding_weight = substat_weights.get(sec_flat_name, 0.0)
+        running_score += sec_flat_value * corresponding_weight
+    if substats_list:
+        for substat in substats_list:
+            substat_name = substat.get("stat", "")
+            substat_value = substat.get("value", 0.0)
+            curr_substat_weight = substat_weights.get(substat_name,0.0)
+            running_score += substat_value * curr_substat_weight
+    return running_score    
+
+def evaluate_single_echo(echo_dict, character_weights):
+    #evaluate a single Echo payload dictionary and return its score. 
+    #first extract the key variables/parameter for scoring
+    curr_slot = echo_dict.get("slot", 0)
+    curr_cost = echo_dict.get("cost", 0)
+    curr_main_stat = echo_dict.get("main_stat", {})
+    curr_sec_flat = echo_dict.get("secondary_flat_stat", {})
+    curr_substats = echo_dict.get("substats", [])
+    curr_main_stat_weights = character_weights.get("mainstat_weights", {})
+    curr_substat_weights = character_weights.get("substat_weights", {})    
+    if not curr_main_stat_weights or not curr_substat_weights:
+        print("scoring failed with error: invalid character weights")
+        return
+    main_stat_score_unnormalized = main_stat_scorer(curr_main_stat, curr_cost, curr_main_stat_weights)
+    substats_score_unnormalized = substat_scorer(curr_substats, curr_sec_flat, curr_substat_weights)
+    curr_index = MAX_SCORE_COST_INDEX_MAP.get(curr_cost, None)
+    if curr_index is None:
+        print(f"warning: scoring failed for echo{curr_slot}")
+        return (curr_slot, 0.0)
+    curr_max_score_list = character_weights.get("max_scores_by_cost", None)
+    if not curr_max_score_list:
+        print("scoring failed with error: cannot find max_scores from character weights.")
+        return
+    curr_max_score = curr_max_score_list[curr_index]
+    curr_echo_score = (main_stat_score_unnormalized + substats_score_unnormalized)/curr_max_score*50
+    return (curr_slot, curr_echo_score)
 
 def echo_scorer(mapped_data):
     #input: receive mapped data from mapper.py, example: see batch_test_mapper_1.txt
