@@ -31,6 +31,18 @@ def get_character_profile(char_name, weights_db):
         weights_needed = weights_db.get("default", {})
     return weights_needed
 
+def main_stat_scorer(main_stat_dict, cost, mainstat_weights):
+    if not main_stat_dict:
+        return 0.0
+    main_stat = main_stat_dict.get("stat", "")
+    main_stat_value = main_stat_dict.get("value", 0)
+    cost_as_string = str(cost)
+    cost_specific_mainstat_weights = mainstat_weights.get(cost_as_string, {})
+    statistical_weight = cost_specific_mainstat_weights.get(main_stat, 0)
+    unnormalized_main_stat_score = main_stat_value * statistical_weight
+    return unnormalized_main_stat_score
+
+
 def echo_scorer(mapped_data):
     #input: receive mapped data from mapper.py, example: see batch_test_mapper_1.txt
     #input: a single python dictionary. 
