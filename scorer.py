@@ -3,6 +3,12 @@ from constants import SUBSTAT_MAX_ROLLS, MAINSTAT_MAX_ROLLS, SECONDARY_MAIN_STAT
 import json
 from mapper import map_card_build
 
+MAX_SCORE_COST_INDEX_MAP = {
+    1: 0,
+    3: 1,
+    4: 2,
+}
+
 
 def load_weights():
     #load cnWeights.json into a python dic and return it. 
@@ -12,6 +18,18 @@ def load_weights():
 
 def reverse_name(name):
     return name[:1].upper() + name[1:]
+
+def get_character_profile(char_name, weights_db):
+    if(char_name == None):
+        print("character not found! set as empty string") 
+        char_name = ""
+    if(char_name == "rover"):
+        char_name = "rover: havoc"
+    # Attempt to retrieve the character dictionary from weights_db using char_name
+    weights_needed = weights_db.get(char_name, None)
+    if(weights_needed == None):
+        weights_needed = weights_db.get("default", {})
+    return weights_needed
 
 def echo_scorer(mapped_data):
     #input: receive mapped data from mapper.py, example: see batch_test_mapper_1.txt
@@ -27,7 +45,37 @@ def echo_scorer(mapped_data):
         print("character not found!")
         return 
     #!this is temperory hardcoded patch, rn no support of multiple rovers, so default to havoc
-    elif(name == "rover"):
+    if(name == "rover"):
         name = "rover: havoc"
-    else: #edge cased handled, now we can lookup weights. 
-        scorer_weights = weights.get(name,"default")
+    #edge cased handled, now we can lookup weights. 
+    scorer_weights = weights.get(name, weights["default"])
+    #load in the echo data from mapped_data for scoring
+    echoes = mapped_data.get("echoes", [])
+    score_numerical = 0
+    for echo in echoes:
+        curr_echo_score = 0 #the current single piece of echo's score
+        cost = echo.get("cost", 0)
+        main_stat = echo.get("main_stat", None)
+        sec_flat = echo.get("secondary_flat_stat", None)
+        substats = echo.get("substats", None)
+        #calculate main stat score.
+        main_stat_value = main_stat.get("value", 0)
+        main_stat_name = main_stat.get("stat", None)
+        main_stat_weight = scorer_weights.get("mainstat_weights", 0)
+        if(main_stat_weight != 0):
+            main_stat_weight = main_stat_weight.get(str(cost), 0)
+            if(main_stat_weight != 0):
+                main_stat_weight = main_stat_weight.get(main_stat_name, 0)
+
+        if(main_stat_weight == 0):
+            print("scoring failed with error: unnormalized_max_score not found!")
+            return
+        
+        unnormalized_max_score = scorer_weights.get("max_scores_by_cost", 100)
+        if (unnormalized_max_score == 100):
+            print("scoring failed with error: unnormalized_max_score not found!")
+            return
+        
+        unnormalized_max_score = unnormalized_max_score[MAX_SCORE_COST_INDEX_MAP[cost]]
+        curr_echo_score += main_stat_value * main_stat_weight /unnormalized_max_score * 50
+        
