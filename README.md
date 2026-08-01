@@ -6,7 +6,7 @@ An automated OCR and analysis engine designed to extract Echo stats, character d
 
 ## 📌 Overview
 
-`EchoGrader` processes build card screenshots, isolates relevant UI bounding boxes, and parses numerical stat distributions into clean, structured JSON-like Python dictionaries for downstream grading algorithms.
+`EchoGraderGem` processes build card screenshots, isolates relevant UI bounding boxes, and parses numerical stat distributions into clean, structured JSON-like Python dictionaries for downstream grading algorithms.
 
 ---
 
@@ -21,6 +21,7 @@ The project follows a modular design pattern where each stage of processing is i
 | `character_id.py` | Header parsing module. Extracts character names using relative coordinate cropping and dynamically strips level metadata (`LV.90`). |
 | `mapper.py` | clean and process the ocr pipeline's output for scoring/data analysis |
 | `main.py` | where everything comes together- playground/debugging center |
+| `scorer.py` | math scripts to score the echoes  |
 
 ---
 
