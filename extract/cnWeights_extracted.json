@@ -1,0 +1,2681 @@
+{
+  "changli": {
+    "substat_weights": {
+      "ATK": 0.1,
+      "ATK%": 1.1,
+      "HP": 0,
+      "HP%": 0,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 2,
+      "Crit. DMG": 1,
+      "Energy Regen": 0.3,
+      "Basic Attack DMG Bonus": 0.0,
+      "Heavy Attack DMG Bonus": 0.0,
+      "Resonance Skill DMG Bonus": 0.66,
+      "Resonance Liberation DMG Bonus": 0.44
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Crit. Rate": 0.5,
+        "Crit. DMG": 0.25,
+        "Healing Bonus": 0
+      },
+      "3": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Energy Regen": 0,
+        "Fusion DMG Bonus": 0.275
+      },
+      "1": {
+        "ATK%": 0.4,
+        "HP": 0,
+        "HP%": 0,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      75.616,
+      79.166,
+      83.166
+    ]
+  },
+  "baizhi": {
+    "substat_weights": {
+      "ATK": 0,
+      "ATK%": 0,
+      "HP": 0.01,
+      "HP%": 1.2,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 0,
+      "Crit. DMG": 0,
+      "Energy Regen": 1.2,
+      "Basic Attack DMG Bonus": 0,
+      "Heavy Attack DMG Bonus": 0,
+      "Resonance Skill DMG Bonus": 0,
+      "Resonance Liberation DMG Bonus": 0
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0,
+        "ATK%": 0,
+        "HP%": 0.3,
+        "DEF%": 0,
+        "Crit. Rate": 0,
+        "Crit. DMG": 0,
+        "Healing Bonus": 0.375
+      },
+      "3": {
+        "ATK": 0.0375,
+        "ATK%": 0.3,
+        "HP%": 0.3,
+        "DEF%": 0,
+        "Energy Regen": 0.3,
+        "Glacio DMG Bonus": 0
+      },
+      "1": {
+        "ATK%": 0,
+        "HP": 0.003,
+        "HP%": 0.4,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      50.559,
+      47.949,
+      44.498
+    ]
+  },
+  "phrolova": {
+    "substat_weights": {
+      "ATK": 0.1,
+      "ATK%": 1.1,
+      "HP": 0,
+      "HP%": 0,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 2,
+      "Crit. DMG": 1,
+      "Energy Regen": 0,
+      "Basic Attack DMG Bonus": 0.0,
+      "Heavy Attack DMG Bonus": 0.0,
+      "Resonance Skill DMG Bonus": 0.737,
+      "Resonance Liberation DMG Bonus": 0.0
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Crit. Rate": 0.5,
+        "Crit. DMG": 0.25,
+        "Healing Bonus": 0
+      },
+      "3": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Energy Regen": 0,
+        "Havoc DMG Bonus": 0.275
+      },
+      "1": {
+        "ATK%": 0.4,
+        "HP": 0,
+        "HP%": 0,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      76.509,
+      80.059,
+      84.059
+    ]
+  },
+  "cantarella": {
+    "substat_weights": {
+      "ATK": 0.1,
+      "ATK%": 1.1,
+      "HP": 0,
+      "HP%": 0,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 2,
+      "Crit. DMG": 1,
+      "Energy Regen": 0.5,
+      "Basic Attack DMG Bonus": 0.66,
+      "Heavy Attack DMG Bonus": 0.0,
+      "Resonance Skill DMG Bonus": 0.0,
+      "Resonance Liberation DMG Bonus": 0.0
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Crit. Rate": 0.5,
+        "Crit. DMG": 0.25,
+        "Healing Bonus": 0
+      },
+      "3": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Energy Regen": 0,
+        "Havoc DMG Bonus": 0.275
+      },
+      "1": {
+        "ATK%": 0.4,
+        "HP": 0,
+        "HP%": 0,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      75.616,
+      79.166,
+      83.166
+    ]
+  },
+  "jinhsi": {
+    "substat_weights": {
+      "ATK": 0.1,
+      "ATK%": 1.1,
+      "HP": 0,
+      "HP%": 0,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 2,
+      "Crit. DMG": 1,
+      "Energy Regen": 0.25,
+      "Basic Attack DMG Bonus": 0.0,
+      "Heavy Attack DMG Bonus": 0.0,
+      "Resonance Skill DMG Bonus": 0.715,
+      "Resonance Liberation DMG Bonus": 0.33
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Crit. Rate": 0.5,
+        "Crit. DMG": 0.25,
+        "Healing Bonus": 0
+      },
+      "3": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Energy Regen": 0,
+        "Spectro DMG Bonus": 0.275
+      },
+      "1": {
+        "ATK%": 0.4,
+        "HP": 0,
+        "HP%": 0,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      76.254,
+      79.804,
+      83.804
+    ]
+  },
+  "lumi": {
+    "substat_weights": {
+      "ATK": 0.1,
+      "ATK%": 1.1,
+      "HP": 0,
+      "HP%": 0,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 2,
+      "Crit. DMG": 1,
+      "Energy Regen": 0.3,
+      "Basic Attack DMG Bonus": 0.66,
+      "Heavy Attack DMG Bonus": 0.0,
+      "Resonance Skill DMG Bonus": 0.11,
+      "Resonance Liberation DMG Bonus": 0.385
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Crit. Rate": 0.5,
+        "Crit. DMG": 0.25,
+        "Healing Bonus": 0
+      },
+      "3": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Energy Regen": 0,
+        "Electro DMG Bonus": 0.275
+      },
+      "1": {
+        "ATK%": 0.4,
+        "HP": 0,
+        "HP%": 0,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      75.616,
+      79.166,
+      83.166
+    ]
+  },
+  "sigrika": {
+    "substat_weights": {
+      "ATK": 0.1,
+      "ATK%": 1,
+      "HP": 0,
+      "HP%": 0,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 2,
+      "Crit. DMG": 1,
+      "Energy Regen": 0.9,
+      "Basic Attack DMG Bonus": 0,
+      "Heavy Attack DMG Bonus": 0,
+      "Resonance Skill DMG Bonus": 0,
+      "Resonance Liberation DMG Bonus": 0
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0.013,
+        "ATK%": 0.13,
+        "HP%": 0,
+        "DEF%": 0,
+        "Crit. Rate": 0.5,
+        "Crit. DMG": 0.25,
+        "Healing Bonus": 0
+      },
+      "3": {
+        "ATK": 0.021,
+        "ATK%": 0.21,
+        "HP%": 0,
+        "DEF%": 0,
+        "Energy Regen": 0.15,
+        "Aero DMG Bonus": 0.21
+      },
+      "1": {
+        "ATK%": 0.3,
+        "HP": 0,
+        "HP%": 0,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      76.159,
+      79.16,
+      83.71
+    ]
+  },
+  "lynae": {
+    "substat_weights": {
+      "ATK": 0.1,
+      "ATK%": 1.1,
+      "HP": 0,
+      "HP%": 0,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 2,
+      "Crit. DMG": 1,
+      "Energy Regen": 0.15,
+      "Basic Attack DMG Bonus": 0.715,
+      "Heavy Attack DMG Bonus": 0.0,
+      "Resonance Skill DMG Bonus": 0.0,
+      "Resonance Liberation DMG Bonus": 0.275
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Crit. Rate": 0.5,
+        "Crit. DMG": 0.25,
+        "Healing Bonus": 0
+      },
+      "3": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Energy Regen": 0,
+        "Spectro DMG Bonus": 0.275
+      },
+      "1": {
+        "ATK%": 0.4,
+        "HP": 0,
+        "HP%": 0,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      76.254,
+      79.804,
+      83.804
+    ]
+  },
+  "zhezhi": {
+    "substat_weights": {
+      "ATK": 0.1,
+      "ATK%": 1.1,
+      "HP": 0,
+      "HP%": 0,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 2,
+      "Crit. DMG": 1,
+      "Energy Regen": 0.2,
+      "Basic Attack DMG Bonus": 0.55,
+      "Heavy Attack DMG Bonus": 0.22,
+      "Resonance Skill DMG Bonus": 0.22,
+      "Resonance Liberation DMG Bonus": 0.0
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Crit. Rate": 0.5,
+        "Crit. DMG": 0.25,
+        "Healing Bonus": 0
+      },
+      "3": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Energy Regen": 0,
+        "Glacio DMG Bonus": 0.275
+      },
+      "1": {
+        "ATK%": 0.4,
+        "HP": 0,
+        "HP%": 0,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      74.34,
+      77.89,
+      81.89
+    ]
+  },
+  "augusta": {
+    "substat_weights": {
+      "ATK": 0.1,
+      "ATK%": 1.1,
+      "HP": 0,
+      "HP%": 0,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 2,
+      "Crit. DMG": 1,
+      "Energy Regen": 0.2,
+      "Basic Attack DMG Bonus": 0.0,
+      "Heavy Attack DMG Bonus": 0.832,
+      "Resonance Skill DMG Bonus": 0.0,
+      "Resonance Liberation DMG Bonus": 0.0
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Crit. Rate": 0.5,
+        "Crit. DMG": 0.25,
+        "Healing Bonus": 0
+      },
+      "3": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Energy Regen": 0,
+        "Electro DMG Bonus": 0.275
+      },
+      "1": {
+        "ATK%": 0.4,
+        "HP": 0,
+        "HP%": 0,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      77.611,
+      81.161,
+      85.161
+    ]
+  },
+  "lingyang": {
+    "substat_weights": {
+      "ATK": 0.1,
+      "ATK%": 1.1,
+      "HP": 0,
+      "HP%": 0,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 2,
+      "Crit. DMG": 1,
+      "Energy Regen": 0.5,
+      "Basic Attack DMG Bonus": 0.385,
+      "Heavy Attack DMG Bonus": 0.0,
+      "Resonance Skill DMG Bonus": 0.605,
+      "Resonance Liberation DMG Bonus": 0.22
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Crit. Rate": 0.5,
+        "Crit. DMG": 0.25,
+        "Healing Bonus": 0
+      },
+      "3": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Energy Regen": 0,
+        "Glacio DMG Bonus": 0.275
+      },
+      "1": {
+        "ATK%": 0.4,
+        "HP": 0,
+        "HP%": 0,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      74.977,
+      78.527,
+      82.527
+    ]
+  },
+  "zani": {
+    "substat_weights": {
+      "ATK": 0.1,
+      "ATK%": 1.1,
+      "HP": 0,
+      "HP%": 0,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 2,
+      "Crit. DMG": 1,
+      "Energy Regen": 0.3,
+      "Basic Attack DMG Bonus": 0.0,
+      "Heavy Attack DMG Bonus": 0.715,
+      "Resonance Skill DMG Bonus": 0.0,
+      "Resonance Liberation DMG Bonus": 0.154
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Crit. Rate": 0.5,
+        "Crit. DMG": 0.25,
+        "Healing Bonus": 0
+      },
+      "3": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Energy Regen": 0,
+        "Spectro DMG Bonus": 0.275
+      },
+      "1": {
+        "ATK%": 0.4,
+        "HP": 0,
+        "HP%": 0,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      76.254,
+      79.804,
+      83.804
+    ]
+  },
+  "jianxin": {
+    "substat_weights": {
+      "ATK": 0.1,
+      "ATK%": 1.1,
+      "HP": 0,
+      "HP%": 0,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 2,
+      "Crit. DMG": 1,
+      "Energy Regen": 0.3,
+      "Basic Attack DMG Bonus": 0.0,
+      "Heavy Attack DMG Bonus": 0.55,
+      "Resonance Skill DMG Bonus": 0.275,
+      "Resonance Liberation DMG Bonus": 0.22
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Crit. Rate": 0.5,
+        "Crit. DMG": 0.25,
+        "Healing Bonus": 0
+      },
+      "3": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Energy Regen": 0,
+        "Aero DMG Bonus": 0.275
+      },
+      "1": {
+        "ATK%": 0.4,
+        "HP": 0,
+        "HP%": 0,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      74.34,
+      77.89,
+      81.89
+    ]
+  },
+  "ciaccona": {
+    "substat_weights": {
+      "ATK": 0.1,
+      "ATK%": 1.1,
+      "HP": 0,
+      "HP%": 0,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 2,
+      "Crit. DMG": 1,
+      "Energy Regen": 0.3,
+      "Basic Attack DMG Bonus": 0.506,
+      "Heavy Attack DMG Bonus": 0.363,
+      "Resonance Skill DMG Bonus": 0.0,
+      "Resonance Liberation DMG Bonus": 0.627
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Crit. Rate": 0.5,
+        "Crit. DMG": 0.25,
+        "Healing Bonus": 0
+      },
+      "3": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Energy Regen": 0,
+        "Aero DMG Bonus": 0.275
+      },
+      "1": {
+        "ATK%": 0.4,
+        "HP": 0,
+        "HP%": 0,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      75.233,
+      78.783,
+      82.783
+    ]
+  },
+  "brant": {
+    "substat_weights": {
+      "ATK": 0.044,
+      "ATK%": 0.44,
+      "HP": 0,
+      "HP%": 0,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 2,
+      "Crit. DMG": 1,
+      "Energy Regen": 0.8,
+      "Basic Attack DMG Bonus": 0.66,
+      "Heavy Attack DMG Bonus": 0.0,
+      "Resonance Skill DMG Bonus": 0.0,
+      "Resonance Liberation DMG Bonus": 0.165
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0.011,
+        "ATK%": 0.11,
+        "HP%": 0,
+        "DEF%": 0,
+        "Crit. Rate": 0.5,
+        "Crit. DMG": 0.25,
+        "Healing Bonus": 0.47
+      },
+      "3": {
+        "ATK": 0.011,
+        "ATK%": 0.11,
+        "HP%": 0,
+        "DEF%": 0,
+        "Energy Regen": 0.25782,
+        "Fusion DMG Bonus": 0.275
+      },
+      "1": {
+        "ATK%": 0.4,
+        "HP": 0,
+        "HP%": 0,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      71.88,
+      74.03,
+      77.33
+    ]
+  },
+  "lucilla": {
+    "substat_weights": {
+      "ATK": 0.1,
+      "ATK%": 1.1,
+      "HP": 0,
+      "HP%": 0,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 2,
+      "Crit. DMG": 1,
+      "Energy Regen": 0,
+      "Basic Attack DMG Bonus": 0.52,
+      "Heavy Attack DMG Bonus": 0.0,
+      "Resonance Skill DMG Bonus": 0.112,
+      "Resonance Liberation DMG Bonus": 0.0
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Crit. Rate": 0.5,
+        "Crit. DMG": 0.25,
+        "Healing Bonus": 0
+      },
+      "3": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Energy Regen": 0,
+        "Glacio DMG Bonus": 0.275
+      },
+      "1": {
+        "ATK%": 0.4,
+        "HP": 0,
+        "HP%": 0,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      73.992,
+      77.542,
+      81.542
+    ]
+  },
+  "rebecca": {
+    "substat_weights": {
+      "ATK": 0.1,
+      "ATK%": 1.1,
+      "HP": 0,
+      "HP%": 0,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 2,
+      "Crit. DMG": 1,
+      "Energy Regen": 0.35,
+      "Basic Attack DMG Bonus": 0.99,
+      "Heavy Attack DMG Bonus": 0.11,
+      "Resonance Skill DMG Bonus": 0.11,
+      "Resonance Liberation DMG Bonus": 0.0
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Crit. Rate": 0.5,
+        "Crit. DMG": 0.25,
+        "Healing Bonus": 0
+      },
+      "3": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Energy Regen": 0,
+        "Electro DMG Bonus": 0.275
+      },
+      "1": {
+        "ATK%": 0.4,
+        "HP": 0,
+        "HP%": 0,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      79.444,
+      82.994,
+      86.994
+    ]
+  },
+  "sanhua": {
+    "substat_weights": {
+      "ATK": 0.1,
+      "ATK%": 1.1,
+      "HP": 0,
+      "HP%": 0,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 2,
+      "Crit. DMG": 1,
+      "Energy Regen": 0.175,
+      "Basic Attack DMG Bonus": 0.0,
+      "Heavy Attack DMG Bonus": 0.2002,
+      "Resonance Skill DMG Bonus": 0.495,
+      "Resonance Liberation DMG Bonus": 0.5005
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Crit. Rate": 0.5,
+        "Crit. DMG": 0.25,
+        "Healing Bonus": 0
+      },
+      "3": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Energy Regen": 0,
+        "Glacio DMG Bonus": 0.275
+      },
+      "1": {
+        "ATK%": 0.4,
+        "HP": 0,
+        "HP%": 0,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      73.765,
+      77.315,
+      81.315
+    ]
+  },
+  "luno": {
+    "substat_weights": {
+      "ATK": 0.1,
+      "ATK%": 1.1,
+      "HP": 0,
+      "HP%": 0,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 2,
+      "Crit. DMG": 1,
+      "Energy Regen": 0.2,
+      "Basic Attack DMG Bonus": 0.0,
+      "Heavy Attack DMG Bonus": 0.0,
+      "Resonance Skill DMG Bonus": 0.0,
+      "Resonance Liberation DMG Bonus": 0.715
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Crit. Rate": 0.5,
+        "Crit. DMG": 0.25,
+        "Healing Bonus": 0
+      },
+      "3": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Energy Regen": 0,
+        "Aero DMG Bonus": 0.275
+      },
+      "1": {
+        "ATK%": 0.4,
+        "HP": 0,
+        "HP%": 0,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      76.254,
+      79.804,
+      83.804
+    ]
+  },
+  "rover: havoc": {
+    "substat_weights": {
+      "ATK": 0.1,
+      "ATK%": 1.1,
+      "HP": 0,
+      "HP%": 0,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 2,
+      "Crit. DMG": 1,
+      "Energy Regen": 0.5,
+      "Basic Attack DMG Bonus": 0.275,
+      "Heavy Attack DMG Bonus": 0.0,
+      "Resonance Skill DMG Bonus": 0.22,
+      "Resonance Liberation DMG Bonus": 0.605
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Crit. Rate": 0.5,
+        "Crit. DMG": 0.25,
+        "Healing Bonus": 0
+      },
+      "3": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Energy Regen": 0,
+        "Havoc DMG Bonus": 0.275
+      },
+      "1": {
+        "ATK%": 0.4,
+        "HP": 0,
+        "HP%": 0,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      74.977,
+      78.527,
+      82.527
+    ]
+  },
+  "default": {
+    "substat_weights": {
+      "ATK": 0.1,
+      "ATK%": 1.1,
+      "HP": 0,
+      "HP%": 0,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 2,
+      "Crit. DMG": 1,
+      "Energy Regen": 0,
+      "Basic Attack DMG Bonus": 0,
+      "Heavy Attack DMG Bonus": 0,
+      "Resonance Skill DMG Bonus": 0,
+      "Resonance Liberation DMG Bonus": 0
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Crit. Rate": 0.5,
+        "Crit. DMG": 0.25,
+        "Healing Bonus": 0
+      },
+      "3": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Energy Regen": 0,
+        "Fusion DMG Bonus": 0.275
+      },
+      "1": {
+        "ATK%": 0.4,
+        "HP": 0,
+        "HP%": 0,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      67.96,
+      71.509,
+      75.509
+    ]
+  },
+  "cartethyia": {
+    "substat_weights": {
+      "ATK": 0,
+      "ATK%": 0,
+      "HP": 0.01,
+      "HP%": 1.1,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 2,
+      "Crit. DMG": 1,
+      "Energy Regen": 0.1,
+      "Basic Attack DMG Bonus": 0.704,
+      "Heavy Attack DMG Bonus": 0.0,
+      "Resonance Skill DMG Bonus": 0.0,
+      "Resonance Liberation DMG Bonus": 0.308
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0,
+        "ATK%": 0,
+        "HP%": 0.3,
+        "DEF%": 0,
+        "Crit. Rate": 0.5,
+        "Crit. DMG": 0.25,
+        "Healing Bonus": 0
+      },
+      "3": {
+        "ATK": 0,
+        "ATK%": 0,
+        "HP%": 0.28,
+        "DEF%": 0,
+        "Energy Regen": 0,
+        "Aero DMG Bonus": 0.28
+      },
+      "1": {
+        "ATK%": 0,
+        "HP": 0.0015,
+        "HP%": 0.3,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      78.986,
+      77.126,
+      79.726
+    ]
+  },
+  "suisui": {
+    "substat_weights": {
+      "ATK": 0,
+      "ATK%": 0,
+      "HP": 0.01,
+      "HP%": 1.49,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 0.3,
+      "Crit. DMG": 0.33,
+      "Energy Regen": 1.4,
+      "Basic Attack DMG Bonus": 0.11,
+      "Heavy Attack DMG Bonus": 0.0,
+      "Resonance Skill DMG Bonus": 0.11,
+      "Resonance Liberation DMG Bonus": 0.0
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0,
+        "ATK%": 0,
+        "HP%": 0.304,
+        "DEF%": 0,
+        "Crit. Rate": 0,
+        "Crit. DMG": 0.228,
+        "Healing Bonus": 0.38
+      },
+      "3": {
+        "ATK": 0,
+        "ATK%": 0,
+        "HP%": 0.3562,
+        "DEF%": 0,
+        "Energy Regen": 0.3339,
+        "Glacio DMG Bonus": 0.3562
+      },
+      "1": {
+        "ATK%": 0,
+        "HP": 0.003,
+        "HP%": 0.42,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      66.94,
+      61.208,
+      60.556
+    ]
+  },
+  "yinlin": {
+    "substat_weights": {
+      "ATK": 0.1,
+      "ATK%": 1.1,
+      "HP": 0,
+      "HP%": 0,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 2,
+      "Crit. DMG": 1,
+      "Energy Regen": 0.4,
+      "Basic Attack DMG Bonus": 0.0,
+      "Heavy Attack DMG Bonus": 0.0,
+      "Resonance Skill DMG Bonus": 0.66,
+      "Resonance Liberation DMG Bonus": 0.33
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Crit. Rate": 0.5,
+        "Crit. DMG": 0.25,
+        "Healing Bonus": 0
+      },
+      "3": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Energy Regen": 0,
+        "Electro DMG Bonus": 0.275
+      },
+      "1": {
+        "ATK%": 0.4,
+        "HP": 0,
+        "HP%": 0,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      75.616,
+      79.166,
+      83.166
+    ]
+  },
+  "encore": {
+    "substat_weights": {
+      "ATK": 0.12,
+      "ATK%": 1.1,
+      "HP": 0,
+      "HP%": 0,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 2,
+      "Crit. DMG": 1,
+      "Energy Regen": 0.3,
+      "Basic Attack DMG Bonus": 0.66,
+      "Heavy Attack DMG Bonus": 0.0,
+      "Resonance Skill DMG Bonus": 0.275,
+      "Resonance Liberation DMG Bonus": 0.22
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Crit. Rate": 0.5,
+        "Crit. DMG": 0.25,
+        "Healing Bonus": 0
+      },
+      "3": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Energy Regen": 0,
+        "Fusion DMG Bonus": 0.275
+      },
+      "1": {
+        "ATK%": 0.4,
+        "HP": 0,
+        "HP%": 0,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      76.816,
+      80.366,
+      84.366
+    ]
+  },
+  "youhu": {
+    "substat_weights": {
+      "ATK": 0.1,
+      "ATK%": 1.1,
+      "HP": 0,
+      "HP%": 0,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 2,
+      "Crit. DMG": 1,
+      "Energy Regen": 0.3,
+      "Basic Attack DMG Bonus": 0.0,
+      "Heavy Attack DMG Bonus": 0.0,
+      "Resonance Skill DMG Bonus": 0.55,
+      "Resonance Liberation DMG Bonus": 0.0
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Crit. Rate": 0.5,
+        "Crit. DMG": 0.25,
+        "Healing Bonus": 0.375
+      },
+      "3": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Energy Regen": 0,
+        "Glacio DMG Bonus": 0.275
+      },
+      "1": {
+        "ATK%": 0.4,
+        "HP": 0,
+        "HP%": 0,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      74.34,
+      77.89,
+      81.89
+    ]
+  },
+  "lucy": {
+    "substat_weights": {
+      "ATK": 0.1,
+      "ATK%": 1.1,
+      "HP": 0,
+      "HP%": 0,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 2,
+      "Crit. DMG": 1,
+      "Energy Regen": 0.3,
+      "Basic Attack DMG Bonus": 0.11,
+      "Heavy Attack DMG Bonus": 0.99,
+      "Resonance Skill DMG Bonus": 0.11,
+      "Resonance Liberation DMG Bonus": 0.0
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Crit. Rate": 0.5,
+        "Crit. DMG": 0.25,
+        "Healing Bonus": 0
+      },
+      "3": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Energy Regen": 0,
+        "Spectro DMG Bonus": 0.275
+      },
+      "1": {
+        "ATK%": 0.4,
+        "HP": 0,
+        "HP%": 0,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      79.444,
+      82.994,
+      86.994
+    ]
+  },
+  "chixia": {
+    "substat_weights": {
+      "ATK": 0.1,
+      "ATK%": 1.1,
+      "HP": 0,
+      "HP%": 0,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 2,
+      "Crit. DMG": 1,
+      "Energy Regen": 0.5,
+      "Basic Attack DMG Bonus": 0.165,
+      "Heavy Attack DMG Bonus": 0.0,
+      "Resonance Skill DMG Bonus": 0.55,
+      "Resonance Liberation DMG Bonus": 0.44
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Crit. Rate": 0.5,
+        "Crit. DMG": 0.25,
+        "Healing Bonus": 0
+      },
+      "3": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Energy Regen": 0,
+        "Fusion DMG Bonus": 0.275
+      },
+      "1": {
+        "ATK%": 0.4,
+        "HP": 0,
+        "HP%": 0,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      74.34,
+      77.89,
+      81.89
+    ]
+  },
+  "roccia": {
+    "substat_weights": {
+      "ATK": 0.1,
+      "ATK%": 1.1,
+      "HP": 0,
+      "HP%": 0,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 2,
+      "Crit. DMG": 1,
+      "Energy Regen": 0.3,
+      "Basic Attack DMG Bonus": 0.0,
+      "Heavy Attack DMG Bonus": 0.84,
+      "Resonance Skill DMG Bonus": 0.0,
+      "Resonance Liberation DMG Bonus": 0.0
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Crit. Rate": 0.5,
+        "Crit. DMG": 0.25,
+        "Healing Bonus": 0
+      },
+      "3": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Energy Regen": 0,
+        "Havoc DMG Bonus": 0.275
+      },
+      "1": {
+        "ATK%": 0.4,
+        "HP": 0,
+        "HP%": 0,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      77.703,
+      81.253,
+      85.253
+    ]
+  },
+  "verina": {
+    "substat_weights": {
+      "ATK": 0.15,
+      "ATK%": 1.2,
+      "HP": 0,
+      "HP%": 0,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 0,
+      "Crit. DMG": 0,
+      "Energy Regen": 1.2,
+      "Basic Attack DMG Bonus": 0,
+      "Heavy Attack DMG Bonus": 0,
+      "Resonance Skill DMG Bonus": 0,
+      "Resonance Liberation DMG Bonus": 0
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0.0375,
+        "ATK%": 0.3,
+        "HP%": 0,
+        "DEF%": 0,
+        "Crit. Rate": 0,
+        "Crit. DMG": 0,
+        "Healing Bonus": 0.375
+      },
+      "3": {
+        "ATK": 0.0375,
+        "ATK%": 0.3,
+        "HP%": 0,
+        "DEF%": 0,
+        "Energy Regen": 0.3003,
+        "Spectro DMG Bonus": 0
+      },
+      "1": {
+        "ATK%": 0.44,
+        "HP": 0,
+        "HP%": 0,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      45.72,
+      51.159,
+      53.324
+    ]
+  },
+  "mornye": {
+    "substat_weights": {
+      "ATK": 0,
+      "ATK%": 0,
+      "HP": 0,
+      "HP%": 0,
+      "DEF": 0.1428,
+      "DEF%": 1.3606,
+      "Crit. Rate": 0.952,
+      "Crit. DMG": 0.6201,
+      "Energy Regen": 1.613,
+      "Basic Attack DMG Bonus": 0.0,
+      "Heavy Attack DMG Bonus": 0.0,
+      "Resonance Skill DMG Bonus": 0.0,
+      "Resonance Liberation DMG Bonus": 0.5173
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0,
+        "ATK%": 0,
+        "HP%": 0,
+        "DEF%": 0.16751,
+        "Crit. Rate": 0,
+        "Crit. DMG": 0.15911,
+        "Healing Bonus": 0.26523
+      },
+      "3": {
+        "ATK": 0,
+        "ATK%": 0,
+        "HP%": 0,
+        "DEF%": 0.2632,
+        "Energy Regen": 0.3125,
+        "Fusion DMG Bonus": 0.333
+      },
+      "1": {
+        "ATK%": 0,
+        "HP": 0,
+        "HP%": 0,
+        "DEF%": 0.77784
+      }
+    },
+    "max_scores_by_cost": [
+      83.021,
+      79.02,
+      76.021
+    ]
+  },
+  "danjin": {
+    "substat_weights": {
+      "ATK": 0.1,
+      "ATK%": 1.1,
+      "HP": 0,
+      "HP%": 0,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 2,
+      "Crit. DMG": 1,
+      "Energy Regen": 0.3,
+      "Basic Attack DMG Bonus": 0.0,
+      "Heavy Attack DMG Bonus": 0.605,
+      "Resonance Skill DMG Bonus": 0.495,
+      "Resonance Liberation DMG Bonus": 0.165
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Crit. Rate": 0.5,
+        "Crit. DMG": 0.25,
+        "Healing Bonus": 0
+      },
+      "3": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Energy Regen": 0,
+        "Havoc DMG Bonus": 0.275
+      },
+      "1": {
+        "ATK%": 0.4,
+        "HP": 0,
+        "HP%": 0,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      74.977,
+      78.527,
+      82.527
+    ]
+  },
+  "rover: aero": {
+    "substat_weights": {
+      "ATK": 0.1,
+      "ATK%": 1.1,
+      "HP": 0,
+      "HP%": 0,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 2,
+      "Crit. DMG": 1,
+      "Energy Regen": 0.2,
+      "Basic Attack DMG Bonus": 0.0,
+      "Heavy Attack DMG Bonus": 0.0,
+      "Resonance Skill DMG Bonus": 0.84,
+      "Resonance Liberation DMG Bonus": 0.216
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Crit. Rate": 0.5,
+        "Crit. DMG": 0.25,
+        "Healing Bonus": 0
+      },
+      "3": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Energy Regen": 0,
+        "Aero DMG Bonus": 0.275
+      },
+      "1": {
+        "ATK%": 0.4,
+        "HP": 0,
+        "HP%": 0,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      77.703,
+      81.253,
+      85.253
+    ]
+  },
+  "xiangli yao": {
+    "substat_weights": {
+      "ATK": 0.1,
+      "ATK%": 1.1,
+      "HP": 0,
+      "HP%": 0,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 2,
+      "Crit. DMG": 1,
+      "Energy Regen": 0.3,
+      "Basic Attack DMG Bonus": 0.165,
+      "Heavy Attack DMG Bonus": 0.0,
+      "Resonance Skill DMG Bonus": 0.22,
+      "Resonance Liberation DMG Bonus": 0.715
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Crit. Rate": 0.5,
+        "Crit. DMG": 0.25,
+        "Healing Bonus": 0
+      },
+      "3": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Energy Regen": 0,
+        "Electro DMG Bonus": 0.275
+      },
+      "1": {
+        "ATK%": 0.4,
+        "HP": 0,
+        "HP%": 0,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      76.254,
+      79.804,
+      83.804
+    ]
+  },
+  "carlotta": {
+    "substat_weights": {
+      "ATK": 0.1,
+      "ATK%": 1.1,
+      "HP": 0,
+      "HP%": 0,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 2,
+      "Crit. DMG": 1,
+      "Energy Regen": 0.2,
+      "Basic Attack DMG Bonus": 0.0,
+      "Heavy Attack DMG Bonus": 0.0,
+      "Resonance Skill DMG Bonus": 0.91,
+      "Resonance Liberation DMG Bonus": 0.0
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Crit. Rate": 0.5,
+        "Crit. DMG": 0.25,
+        "Healing Bonus": 0
+      },
+      "3": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Energy Regen": 0,
+        "Glacio DMG Bonus": 0.275
+      },
+      "1": {
+        "ATK%": 0.4,
+        "HP": 0,
+        "HP%": 0,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      78.516,
+      82.066,
+      86.066
+    ]
+  },
+  "taoqi": {
+    "substat_weights": {
+      "ATK": 0,
+      "ATK%": 0,
+      "HP": 0,
+      "HP%": 0,
+      "DEF": 0.15,
+      "DEF%": 1.2,
+      "Crit. Rate": 1.4,
+      "Crit. DMG": 0.7,
+      "Basic Attack DMG Bonus": 0.72,
+      "Resonance Skill DMG Bonus": 0.24,
+      "Resonance Liberation DMG Bonus": 0.48,
+      "Energy Regen": 0.3,
+      "Heavy Attack DMG Bonus": 0.0
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0,
+        "ATK%": 0,
+        "HP%": 0,
+        "DEF%": 0.4,
+        "Crit. Rate": 0.3,
+        "Crit. DMG": 0.15,
+        "Healing Bonus": 0.375
+      },
+      "3": {
+        "ATK": 0,
+        "ATK%": 0,
+        "HP%": 0,
+        "DEF%": 0.255,
+        "Energy Regen": 0,
+        "Havoc DMG Bonus": 0.275
+      },
+      "1": {
+        "ATK%": 0,
+        "HP": 0,
+        "HP%": 0,
+        "DEF%": 0.44
+      }
+    },
+    "max_scores_by_cost": [
+      73.812,
+      75.582,
+      82.612
+    ]
+  },
+  "chisa": {
+    "substat_weights": {
+      "ATK": 0.1,
+      "ATK%": 1.1,
+      "HP": 0,
+      "HP%": 0,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 2,
+      "Crit. DMG": 1,
+      "Energy Regen": 0.25,
+      "Basic Attack DMG Bonus": 0.0,
+      "Heavy Attack DMG Bonus": 0.0,
+      "Resonance Skill DMG Bonus": 0.0,
+      "Resonance Liberation DMG Bonus": 0.605
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Crit. Rate": 0.5,
+        "Crit. DMG": 0.25,
+        "Healing Bonus": 0
+      },
+      "3": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Energy Regen": 0,
+        "Havoc DMG Bonus": 0.275
+      },
+      "1": {
+        "ATK%": 0.4,
+        "HP": 0,
+        "HP%": 0,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      74.977,
+      78.527,
+      82.527
+    ]
+  },
+  "yangyang": {
+    "substat_weights": {
+      "ATK": 0.1,
+      "ATK%": 1.1,
+      "HP": 0,
+      "HP%": 0,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 2,
+      "Crit. DMG": 1,
+      "Energy Regen": 0.2,
+      "Basic Attack DMG Bonus": 0.33,
+      "Heavy Attack DMG Bonus": 0.165,
+      "Resonance Skill DMG Bonus": 0.165,
+      "Resonance Liberation DMG Bonus": 0.495
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Crit. Rate": 0.5,
+        "Crit. DMG": 0.25,
+        "Healing Bonus": 0
+      },
+      "3": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Energy Regen": 0,
+        "Aero DMG Bonus": 0.275
+      },
+      "1": {
+        "ATK%": 0.4,
+        "HP": 0,
+        "HP%": 0,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      73.702,
+      77.252,
+      81.252
+    ]
+  },
+  "the shorekeeper": {
+    "substat_weights": {
+      "ATK": 0,
+      "ATK%": 0,
+      "HP": 0.02,
+      "HP%": 1.2,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 0,
+      "Crit. DMG": 0.33,
+      "Energy Regen": 1.1,
+      "Basic Attack DMG Bonus": 0.0,
+      "Heavy Attack DMG Bonus": 0.0,
+      "Resonance Skill DMG Bonus": 0.0,
+      "Resonance Liberation DMG Bonus": 0.385
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0,
+        "ATK%": 0,
+        "HP%": 0.304,
+        "DEF%": 0,
+        "Crit. Rate": 0,
+        "Crit. DMG": 0.228,
+        "Healing Bonus": 0.38
+      },
+      "3": {
+        "ATK": 0,
+        "ATK%": 0,
+        "HP%": 0.3334,
+        "DEF%": 0,
+        "Energy Regen": 0.3125,
+        "Spectro DMG Bonus": 0.3334
+      },
+      "1": {
+        "ATK%": 0,
+        "HP": 0.003,
+        "HP%": 0.42,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      66.972,
+      60.556,
+      60.587
+    ]
+  },
+  "luuk herssen": {
+    "substat_weights": {
+      "ATK": 0.1,
+      "ATK%": 1.1,
+      "HP": 0,
+      "HP%": 0,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 2,
+      "Crit. DMG": 1,
+      "Energy Regen": 0.4,
+      "Basic Attack DMG Bonus": 0.91,
+      "Heavy Attack DMG Bonus": 0.0,
+      "Resonance Skill DMG Bonus": 0.0,
+      "Resonance Liberation DMG Bonus": 0.0
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Crit. Rate": 0.5,
+        "Crit. DMG": 0.25,
+        "Healing Bonus": 0
+      },
+      "3": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Energy Regen": 0,
+        "Spectro DMG Bonus": 0.275
+      },
+      "1": {
+        "ATK%": 0.4,
+        "HP": 0,
+        "HP%": 0,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      78.516,
+      82.066,
+      86.066
+    ]
+  },
+  "mortefi": {
+    "substat_weights": {
+      "ATK": 0.1,
+      "ATK%": 1.1,
+      "HP": 0,
+      "HP%": 0,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 2,
+      "Crit. DMG": 1,
+      "Energy Regen": 0.5,
+      "Basic Attack DMG Bonus": 0.0,
+      "Heavy Attack DMG Bonus": 0.0,
+      "Resonance Skill DMG Bonus": 0.33,
+      "Resonance Liberation DMG Bonus": 0.605
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Crit. Rate": 0.5,
+        "Crit. DMG": 0.25,
+        "Healing Bonus": 0
+      },
+      "3": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Energy Regen": 0,
+        "Fusion DMG Bonus": 0.275
+      },
+      "1": {
+        "ATK%": 0.4,
+        "HP": 0,
+        "HP%": 0,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      74.977,
+      78.527,
+      82.527
+    ]
+  },
+  "yuanwu": {
+    "substat_weights": {
+      "ATK": 0,
+      "ATK%": 0,
+      "HP": 0,
+      "HP%": 0,
+      "DEF": 0.1,
+      "DEF%": 0.8,
+      "Crit. Rate": 2,
+      "Crit. DMG": 1,
+      "Energy Regen": 0.3,
+      "Basic Attack DMG Bonus": 0.0,
+      "Heavy Attack DMG Bonus": 0.0,
+      "Resonance Skill DMG Bonus": 0.495,
+      "Resonance Liberation DMG Bonus": 0.495
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0,
+        "ATK%": 0,
+        "HP%": 0,
+        "DEF%": 0.4,
+        "Crit. Rate": 0.5,
+        "Crit. DMG": 0.25,
+        "Healing Bonus": 0
+      },
+      "3": {
+        "ATK": 0,
+        "ATK%": 0,
+        "HP%": 0,
+        "DEF%": 0.275,
+        "Energy Regen": 0,
+        "Electro DMG Bonus": 0.275
+      },
+      "1": {
+        "ATK%": 0,
+        "HP": 0,
+        "HP%": 0,
+        "DEF%": 0.4
+      }
+    },
+    "max_scores_by_cost": [
+      73.702,
+      74.752,
+      77.502
+    ]
+  },
+  "camellya": {
+    "substat_weights": {
+      "ATK": 0.1,
+      "ATK%": 1.1,
+      "HP": 0,
+      "HP%": 0,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 2,
+      "Crit. DMG": 1,
+      "Energy Regen": 0.15,
+      "Basic Attack DMG Bonus": 0.715,
+      "Heavy Attack DMG Bonus": 0.0,
+      "Resonance Skill DMG Bonus": 0.0,
+      "Resonance Liberation DMG Bonus": 0.275
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Crit. Rate": 0.5,
+        "Crit. DMG": 0.25,
+        "Healing Bonus": 0
+      },
+      "3": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Energy Regen": 0,
+        "Havoc DMG Bonus": 0.275
+      },
+      "1": {
+        "ATK%": 0.4,
+        "HP": 0,
+        "HP%": 0,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      76.254,
+      79.804,
+      83.804
+    ]
+  },
+  "denia": {
+    "substat_weights": {
+      "ATK": 0.1,
+      "ATK%": 1.1,
+      "HP": 0,
+      "HP%": 0,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 2,
+      "Crit. DMG": 1,
+      "Energy Regen": 0.3,
+      "Basic Attack DMG Bonus": 0.13,
+      "Heavy Attack DMG Bonus": 0.0,
+      "Resonance Skill DMG Bonus": 0.13,
+      "Resonance Liberation DMG Bonus": 0.91
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Crit. Rate": 0.5,
+        "Crit. DMG": 0.25,
+        "Healing Bonus": 0
+      },
+      "3": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Energy Regen": 0,
+        "Fusion DMG Bonus": 0.275
+      },
+      "1": {
+        "ATK%": 0.4,
+        "HP": 0,
+        "HP%": 0,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      78.516,
+      82.066,
+      86.066
+    ]
+  },
+  "phoebe": {
+    "substat_weights": {
+      "ATK": 0.1,
+      "ATK%": 1.1,
+      "HP": 0,
+      "HP%": 0,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 2,
+      "Crit. DMG": 1,
+      "Energy Regen": 0.1,
+      "Basic Attack DMG Bonus": 0.088,
+      "Heavy Attack DMG Bonus": 0.66,
+      "Resonance Skill DMG Bonus": 0.055,
+      "Resonance Liberation DMG Bonus": 0.187
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Crit. Rate": 0.5,
+        "Crit. DMG": 0.25,
+        "Healing Bonus": 0
+      },
+      "3": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Energy Regen": 0,
+        "Spectro DMG Bonus": 0.275
+      },
+      "1": {
+        "ATK%": 0.4,
+        "HP": 0,
+        "HP%": 0,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      75.616,
+      79.166,
+      83.166
+    ]
+  },
+  "rover: electro": {
+    "substat_weights": {
+      "ATK": 0.118,
+      "ATK%": 1.212,
+      "HP": 0,
+      "HP%": 0,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 2,
+      "Crit. DMG": 0.75,
+      "Energy Regen": 0.25,
+      "Basic Attack DMG Bonus": 0.0608,
+      "Heavy Attack DMG Bonus": 0.0608,
+      "Resonance Skill DMG Bonus": 0.729,
+      "Resonance Liberation DMG Bonus": 0.486
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Crit. Rate": 0.5,
+        "Crit. DMG": 0.25,
+        "Healing Bonus": 0
+      },
+      "3": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Energy Regen": 0,
+        "Electro DMG Bonus": 0.275
+      },
+      "1": {
+        "ATK%": 0.4,
+        "HP": 0,
+        "HP%": 0,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      73.545,
+      77.095,
+      81.095
+    ]
+  },
+  "lupa": {
+    "substat_weights": {
+      "ATK": 0.1,
+      "ATK%": 1.1,
+      "HP": 0,
+      "HP%": 0,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 2,
+      "Crit. DMG": 1,
+      "Energy Regen": 0.2,
+      "Basic Attack DMG Bonus": 0.0,
+      "Heavy Attack DMG Bonus": 0.0,
+      "Resonance Skill DMG Bonus": 0.231,
+      "Resonance Liberation DMG Bonus": 0.737
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Crit. Rate": 0.5,
+        "Crit. DMG": 0.25,
+        "Healing Bonus": 0
+      },
+      "3": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Energy Regen": 0,
+        "Fusion DMG Bonus": 0.275
+      },
+      "1": {
+        "ATK%": 0.4,
+        "HP": 0,
+        "HP%": 0,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      76.509,
+      80.059,
+      84.059
+    ]
+  },
+  "buling": {
+    "substat_weights": {
+      "ATK": 0.15,
+      "ATK%": 1.2,
+      "HP": 0,
+      "HP%": 0,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 0,
+      "Crit. DMG": 0,
+      "Energy Regen": 1.2,
+      "Basic Attack DMG Bonus": 0,
+      "Heavy Attack DMG Bonus": 0,
+      "Resonance Skill DMG Bonus": 0,
+      "Resonance Liberation DMG Bonus": 0
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0.0375,
+        "ATK%": 0.3,
+        "HP%": 0,
+        "DEF%": 0,
+        "Crit. Rate": 0,
+        "Crit. DMG": 0,
+        "Healing Bonus": 0.375
+      },
+      "3": {
+        "ATK": 0.0375,
+        "ATK%": 0.3,
+        "HP%": 0,
+        "DEF%": 0,
+        "Energy Regen": 0.3003,
+        "Electro DMG Bonus": 0
+      },
+      "1": {
+        "ATK%": 0.44,
+        "HP": 0,
+        "HP%": 0,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      45.72,
+      51.159,
+      53.324
+    ]
+  },
+  "calcharo": {
+    "substat_weights": {
+      "ATK": 0.1,
+      "ATK%": 1.1,
+      "HP": 0,
+      "HP%": 0,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 2,
+      "Crit. DMG": 1,
+      "Energy Regen": 0.3,
+      "Basic Attack DMG Bonus": 0.187,
+      "Heavy Attack DMG Bonus": 0.0,
+      "Resonance Skill DMG Bonus": 0.242,
+      "Resonance Liberation DMG Bonus": 0.715
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Crit. Rate": 0.5,
+        "Crit. DMG": 0.25,
+        "Healing Bonus": 0
+      },
+      "3": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Energy Regen": 0,
+        "Electro DMG Bonus": 0.275
+      },
+      "1": {
+        "ATK%": 0.4,
+        "HP": 0,
+        "HP%": 0,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      76.254,
+      79.804,
+      83.804
+    ]
+  },
+  "yangyang: xuanling": {
+    "substat_weights": {
+      "ATK": 0.11,
+      "ATK%": 1.11,
+      "HP": 0,
+      "HP%": 0,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 1.43,
+      "Crit. DMG": 0.87,
+      "Energy Regen": 0.4,
+      "Basic Attack DMG Bonus": 0.117,
+      "Heavy Attack DMG Bonus": 1.053,
+      "Resonance Skill DMG Bonus": 0.117,
+      "Resonance Liberation DMG Bonus": 0.0
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Crit. Rate": 0.5,
+        "Crit. DMG": 0.25,
+        "Healing Bonus": 0
+      },
+      "3": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Energy Regen": 0,
+        "Havoc DMG Bonus": 0.275
+      },
+      "1": {
+        "ATK%": 0.4,
+        "HP": 0,
+        "HP%": 0,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      72.175,
+      75.725,
+      79.725
+    ]
+  },
+  "qiuyuan": {
+    "substat_weights": {
+      "ATK": 0.1,
+      "ATK%": 1.1,
+      "HP": 0,
+      "HP%": 0,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 2,
+      "Crit. DMG": 1,
+      "Energy Regen": 0.2,
+      "Basic Attack DMG Bonus": 0.0,
+      "Heavy Attack DMG Bonus": 0.561,
+      "Resonance Skill DMG Bonus": 0.0,
+      "Resonance Liberation DMG Bonus": 0.0
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Crit. Rate": 0.5,
+        "Crit. DMG": 0.25,
+        "Healing Bonus": 0
+      },
+      "3": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Energy Regen": 0,
+        "Aero DMG Bonus": 0.275
+      },
+      "1": {
+        "ATK%": 0.4,
+        "HP": 0,
+        "HP%": 0,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      74.467,
+      78.017,
+      82.017
+    ]
+  },
+  "rover: spectro": {
+    "substat_weights": {
+      "ATK": 0.1,
+      "ATK%": 1.1,
+      "HP": 0,
+      "HP%": 0,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 2,
+      "Crit. DMG": 1,
+      "Energy Regen": 0.25,
+      "Basic Attack DMG Bonus": 0.165,
+      "Heavy Attack DMG Bonus": 0.165,
+      "Resonance Skill DMG Bonus": 0.66,
+      "Resonance Liberation DMG Bonus": 0.22
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Crit. Rate": 0.5,
+        "Crit. DMG": 0.25,
+        "Healing Bonus": 0
+      },
+      "3": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Energy Regen": 0,
+        "Spectro DMG Bonus": 0.275
+      },
+      "1": {
+        "ATK%": 0.4,
+        "HP": 0,
+        "HP%": 0,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      75.616,
+      79.166,
+      83.166
+    ]
+  },
+  "jiyan": {
+    "substat_weights": {
+      "ATK": 0.1,
+      "ATK%": 1.1,
+      "HP": 0,
+      "HP%": 0,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 2,
+      "Crit. DMG": 1,
+      "Energy Regen": 0.3,
+      "Basic Attack DMG Bonus": 0.165,
+      "Heavy Attack DMG Bonus": 0.715,
+      "Resonance Skill DMG Bonus": 0.33,
+      "Resonance Liberation DMG Bonus": 0.0
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Crit. Rate": 0.5,
+        "Crit. DMG": 0.25,
+        "Healing Bonus": 0
+      },
+      "3": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Energy Regen": 0,
+        "Aero DMG Bonus": 0.275
+      },
+      "1": {
+        "ATK%": 0.4,
+        "HP": 0,
+        "HP%": 0,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      76.254,
+      79.804,
+      83.804
+    ]
+  },
+  "galbrena": {
+    "substat_weights": {
+      "ATK": 0.1,
+      "ATK%": 1.1,
+      "HP": 0,
+      "HP%": 0,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 2,
+      "Crit. DMG": 1,
+      "Energy Regen": 0.2,
+      "Basic Attack DMG Bonus": 0.0,
+      "Heavy Attack DMG Bonus": 0.418,
+      "Resonance Skill DMG Bonus": 0.0,
+      "Resonance Liberation DMG Bonus": 0.0
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Crit. Rate": 0.5,
+        "Crit. DMG": 0.25,
+        "Healing Bonus": 0
+      },
+      "3": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Energy Regen": 0,
+        "Fusion DMG Bonus": 0.275
+      },
+      "1": {
+        "ATK%": 0.4,
+        "HP": 0,
+        "HP%": 0,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      72.808,
+      76.358,
+      80.358
+    ]
+  },
+  "hiyuki": {
+    "substat_weights": {
+      "ATK": 0.13,
+      "ATK%": 1.3,
+      "HP": 0,
+      "HP%": 0,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 2,
+      "Crit. DMG": 1,
+      "Energy Regen": 0.3,
+      "Basic Attack DMG Bonus": 0.0,
+      "Heavy Attack DMG Bonus": 0.0,
+      "Resonance Skill DMG Bonus": 0.13,
+      "Resonance Liberation DMG Bonus": 1.17
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0.025,
+        "ATK%": 0.3334,
+        "HP%": 0,
+        "DEF%": 0,
+        "Crit. Rate": 0.5,
+        "Crit. DMG": 0.25,
+        "Healing Bonus": 0
+      },
+      "3": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Energy Regen": 0,
+        "Glacio DMG Bonus": 0.275
+      },
+      "1": {
+        "ATK%": 0.4,
+        "HP": 0,
+        "HP%": 0,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      85.652,
+      89.202,
+      93.202
+    ]
+  },
+  "aalto": {
+    "substat_weights": {
+      "ATK": 0.1,
+      "ATK%": 1.1,
+      "HP": 0,
+      "HP%": 0,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 2,
+      "Crit. DMG": 1,
+      "Energy Regen": 0,
+      "Basic Attack DMG Bonus": 0.77,
+      "Heavy Attack DMG Bonus": 0.0,
+      "Resonance Skill DMG Bonus": 0.11,
+      "Resonance Liberation DMG Bonus": 0.11
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Crit. Rate": 0.5,
+        "Crit. DMG": 0.25,
+        "Healing Bonus": 0
+      },
+      "3": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Energy Regen": 0,
+        "Aero DMG Bonus": 0.275
+      },
+      "1": {
+        "ATK%": 0.4,
+        "HP": 0,
+        "HP%": 0,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      76.892,
+      80.442,
+      84.442
+    ]
+  },
+  "aemeath": {
+    "substat_weights": {
+      "ATK": 0.1,
+      "ATK%": 1.1,
+      "HP": 0,
+      "HP%": 0,
+      "DEF": 0,
+      "DEF%": 0,
+      "Crit. Rate": 2,
+      "Crit. DMG": 1,
+      "Energy Regen": 0.3,
+      "Basic Attack DMG Bonus": 0.0,
+      "Heavy Attack DMG Bonus": 0.0,
+      "Resonance Skill DMG Bonus": 0.0,
+      "Resonance Liberation DMG Bonus": 0.91
+    },
+    "mainstat_weights": {
+      "4": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Crit. Rate": 0.5,
+        "Crit. DMG": 0.25,
+        "Healing Bonus": 0
+      },
+      "3": {
+        "ATK": 0.025,
+        "ATK%": 0.275,
+        "HP%": 0,
+        "DEF%": 0,
+        "Energy Regen": 0,
+        "Fusion DMG Bonus": 0.275
+      },
+      "1": {
+        "ATK%": 0.4,
+        "HP": 0,
+        "HP%": 0,
+        "DEF%": 0
+      }
+    },
+    "max_scores_by_cost": [
+      78.516,
+      82.066,
+      86.066
+    ]
+  }
+}
