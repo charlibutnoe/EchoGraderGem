@@ -1,20 +1,21 @@
 #where everything comes together
 #playground/debugging center
 
+import json
 from pprint import pprint
 from echo_ocr import card_to_stats
 from character_id import get_character_name
 from mapper import map_card_build
+from scorer import echo_scorer
 
+test_scorer_filename = "tests_input_scorer.json"
+
+"""
 filename = "./test_cards/card1.jpeg"
 name = get_character_name(filename)
 echo_data = card_to_stats(filename)
 mapper_output = map_card_build(name, echo_data)
-
-#print(f"+++  {name}. +++")
-#print(f"Total Echoes parsed: {len(data)}")
-print("\n--- testing mapper ---")
-pprint(mapper_output, sort_dicts=False)
+"""
 
 
 def batch_test_mapper(start = 1, end = 50):
@@ -30,5 +31,12 @@ def batch_test_mapper(start = 1, end = 50):
         except Exception as e:
             print(f"[X] Card {i:02d} CRASHED: {e}")
 
+def test_scorer(filename):
+    with open(filename, "r") as f:
+        s = json.load(f)
+    pprint(echo_scorer(s), sort_dicts=False)
+
+
 if __name__ == "__main__":
-    batch_test_mapper()
+    #batch_test_mapper()
+    test_scorer(test_scorer_filename)
