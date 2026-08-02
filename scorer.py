@@ -32,16 +32,16 @@ def reverse_name(name):
         name = "iuno"
     return name[:1].upper() + name[1:]
 
-def get_character_profile(char_name, weights_db):
+def get_character_profile(char_name, weights_db, rover_element = "havoc"):
     if(char_name == None):
         print("character not found! set as empty string") 
         char_name = ""
     if(char_name == "rover"):
-        char_name = "rover: havoc"
+        char_name = f"rover: {rover_element.lower().strip()}"
     # Attempt to retrieve the character dictionary from weights_db using char_name
     weights_needed = weights_db.get(char_name, None)
     if(weights_needed == None):
-        print(f"warning: character {char_name}weights not found, setting to default")
+        print(f"warning: character {char_name} weights not found, setting to default")
         weights_needed = weights_db.get("default", {})
     return weights_needed
 
@@ -93,7 +93,7 @@ def evaluate_single_echo(echo_dict, character_weights):
     curr_echo_score = (main_stat_score_unnormalized + substats_score_unnormalized)/curr_max_score*50
     return (curr_slot, curr_echo_score)
 
-def echo_scorer(mapped_data):
+def echo_scorer(mapped_data, rover_element = "havoc"):
     """
     input: receive mapped data from mapper.py, example: see entries in batch_test_mapper_1.txt - a single python dictionary. 
     output: A structured Python dictionary containing:
@@ -104,7 +104,7 @@ def echo_scorer(mapped_data):
     """
     weights_db = load_weights() #load in the weights for use. 
     character_name = mapped_data.get("character", "")
-    character_weights = get_character_profile(character_name, weights_db)
+    character_weights = get_character_profile(character_name, weights_db, rover_element)
     if (not character_weights or not character_weights.get("mainstat_weights", {})
         or not character_weights.get("substat_weights", {}) 
         or not character_weights.get("max_scores_by_cost", None)):
