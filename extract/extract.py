@@ -95,14 +95,14 @@ CHAR_MAP = {
 # Map characters to their specific elemental damage type
 CHAR_ELEMENTS = {
     "changli": "Fusion", "baizhi": "Glacio", "phrolova": "Havoc", "cantarella": "Havoc",
-    "jinhsi": "Spectro", "lumi": "Spectro", "jiyan": "Aero", "sigrika": "Aero",
+    "jinhsi": "Spectro", "lumi": "Electro", "jiyan": "Aero", "sigrika": "Aero",
     "lynae": "Spectro", "zhezhi": "Glacio", "augusta": "Electro", "lingyang": "Glacio",
     "zani": "Spectro", "jianxin": "Aero", "ciaccona": "Aero", "brant": "Fusion",
-    "lucilla": "Glacio", "rebecca": "Electro", "sanhua": "Glacio", "luno": "Spectro",
+    "lucilla": "Glacio", "rebecca": "Electro", "sanhua": "Glacio", "luno": "Aero",
     "cartethyia": "Aero", "suisui": "Glacio", "yinlin": "Electro", "encore": "Fusion",
     "youhu": "Glacio", "lucy": "Spectro", "chixia": "Fusion", "roccia": "Havoc",
     "verina": "Spectro", "mornye": "Fusion", "danjin": "Havoc", "xiangli yao": "Electro",
-    "taoqi": "Havoc", "chisa": "Spectro", "yangyang": "Aero", "the shorekeeper": "Spectro",
+    "taoqi": "Havoc", "chisa": "Havoc", "yangyang": "Aero", "the shorekeeper": "Spectro",
     "mortefi": "Fusion", "luuk herssen": "Spectro", "yuanwu": "Electro", "camellya": "Havoc",
     "denia": "Fusion", "carlotta": "Glacio", "phoebe": "Spectro", "lupa": "Fusion",
     "buling": "Electro", "calcharo": "Electro", "yangyang: xuanling": "Havoc",
