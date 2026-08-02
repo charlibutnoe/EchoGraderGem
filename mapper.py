@@ -1,4 +1,5 @@
 #process ocr pipeline's output for scoring/data analysis
+#might need an alias function?
 from constants import SUBSTAT_MAX_ROLLS, MAINSTAT_MAX_ROLLS, SECONDARY_MAIN_STATS
 
 def normalize_name(name):

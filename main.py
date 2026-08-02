@@ -31,12 +31,12 @@ def batch_test_mapper(start = 1, end = 50):
         except Exception as e:
             print(f"[X] Card {i:02d} CRASHED: {e}")
 
-def test_scorer(filename):
+def test_scorer(filename): #individual case testing, no ocr.
     with open(filename, "r") as f:
         s = json.load(f)
     pprint(echo_scorer(s), sort_dicts=False)
 
-def batch_test_scorer(filename):
+def batch_test_scorer(filename): #batch testing scorer on a bunch of cards data and write to a json file
     with open(filename, "r") as f:
         s = json.load(f)
     results = []

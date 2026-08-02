@@ -20,8 +20,9 @@ The project follows a modular design pattern where each stage of processing is i
 | `echo_ocr.py` | Core statistical extraction pipeline. Lazy-loads PaddleOCR, sanitizes OCR token streams, handles multi-line stat labels, and applies game-rule fallbacks. |
 | `character_id.py` | Header parsing module. Extracts character names using relative coordinate cropping and dynamically strips level metadata (`LV.90`). |
 | `mapper.py` | clean and process the ocr pipeline's output for scoring/data analysis |
-| `main.py` | where everything comes together- playground/debugging center |
+| `main.py` | testing playground/debugging center |
 | `scorer.py` | math scripts to score the echoes  |
+| `echo_grader.py` | takes in a wuwa build card and return a formatted report. In cli phase currently |
 
 ---
 
