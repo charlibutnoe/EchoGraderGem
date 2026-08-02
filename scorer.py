@@ -41,6 +41,7 @@ def get_character_profile(char_name, weights_db):
     # Attempt to retrieve the character dictionary from weights_db using char_name
     weights_needed = weights_db.get(char_name, None)
     if(weights_needed == None):
+        print(f"warning: character {char_name}weights not found, setting to default")
         weights_needed = weights_db.get("default", {})
     return weights_needed
 

@@ -36,7 +36,19 @@ def test_scorer(filename):
         s = json.load(f)
     pprint(echo_scorer(s), sort_dicts=False)
 
+def batch_test_scorer(filename):
+    with open(filename, "r") as f:
+        s = json.load(f)
+    results = []
+    for item in s:
+        results.append(echo_scorer(item))
+
+    with open("batch_test_scorer_result.json", "w") as f:
+        json.dump(results, f, indent = 4)
+
+    print("Batch testing complete. Results saved to batch_test_scorer_result.json")
 
 if __name__ == "__main__":
     #batch_test_mapper()
-    test_scorer(test_scorer_filename)
+    #test_scorer(test_scorer_filename)
+    batch_test_scorer("batch_test_data.json")
