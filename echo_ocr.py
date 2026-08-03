@@ -123,10 +123,10 @@ def card_to_stats(image_path):
     if not echo_crops:
         print(f"[-] Error: Could not process image at '{image_path}'")
         return []   
+    batch_results = engine.predict(echo_crops)
     card_data = []
-    for i, crop in enumerate(echo_crops):
-        result = engine.predict(crop)
-        raw_texts = result[0]['rec_texts'] if result and result[0] else []
+    for i, single_result in enumerate(batch_results):
+        raw_texts = single_result[0]['rec_texts'] if single_result and single_result[0] else []
         echo_stats = ocr_parse(raw_texts)
         
         card_data.append({
