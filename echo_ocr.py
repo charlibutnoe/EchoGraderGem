@@ -16,7 +16,7 @@ ocr = None
 def _get_ocr_engine():
     global ocr
     if ocr is None:
-        ocr = PaddleOCR(lang="en")
+        ocr = PaddleOCR(lang="en", rec_batch_num = 5)
     return ocr
 
 def clean_token(token):
@@ -123,7 +123,7 @@ def card_to_stats(image_path):
     if not echo_crops:
         print(f"[-] Error: Could not process image at '{image_path}'")
         return []   
-    batch_results = engine.predict(echo_crops)
+    batch_results = engine.predict(echo_crops,)
     card_data = []
     for i, single_result in enumerate(batch_results):
         raw_texts = single_result['rec_texts'] if isinstance(single_result, dict) and 'rec_texts' in single_result else []
