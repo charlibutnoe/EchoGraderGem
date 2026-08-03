@@ -126,7 +126,7 @@ def card_to_stats(image_path):
     batch_results = engine.predict(echo_crops)
     card_data = []
     for i, single_result in enumerate(batch_results):
-        raw_texts = single_result[0]['rec_texts'] if single_result and single_result[0] else []
+        raw_texts = single_result['rec_texts'] if isinstance(single_result, dict) and 'rec_texts' in single_result else []
         echo_stats = ocr_parse(raw_texts)
         
         card_data.append({
@@ -138,21 +138,7 @@ def card_to_stats(image_path):
 
 
 def main():
-    # --- RUNNING OCR PIPELINE ---
-    ocr = PaddleOCR(lang="en")
-    #echoes = get_processed_echoes("test_card.jpeg")
-    echoes = get_processed_echoes("./test_cards/card1.jpeg")
-
-    for i, echo in enumerate(echoes):
-        print(f"\n====== Echo {i+1} ======")
-        result = ocr.predict(echo)
-        raw_texts = result[0]['rec_texts']
-        print(raw_texts)
-        
-        structured_data = ocr_parse(raw_texts)
-        
-        for item in structured_data:
-            print(f"  • {item['stat']}: {item['value']}")
+    test = card_to_stats("./test_cards/card1.jpeg")
 
 def batch_test(l):
     ocr = PaddleOCR(lang="en")
@@ -198,6 +184,6 @@ def range_test(start, end):
                 print(f"  • {item['stat']}: {item['value']}")
 
 if __name__ == "__main__":
-    #main()
+    main()
     #batch_test(40)
-    range_test(41,50)
+    #range_test(41,50)
