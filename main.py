@@ -12,7 +12,7 @@ from scorer import echo_scorer
 
 test_scorer_filename = "tests_input_scorer.json"
 BASE_DIR = Path(__file__).parent
-IMAGE_PATH = BASE_DIR/"test_cards"/"card13.jpeg"
+IMAGE_PATH = BASE_DIR/"test_cards"/"card2.jpeg"
 warnings.filterwarnings("ignore")
 """
 filename = "./test_cards/card1.jpeg"

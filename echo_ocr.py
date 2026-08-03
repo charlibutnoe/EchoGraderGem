@@ -123,7 +123,7 @@ def card_to_stats(image_path):
     if not echo_crops:
         print(f"[-] Error: Could not process image at '{image_path}'")
         return []   
-    batch_results = engine.predict(echo_crops,)
+    batch_results = engine.predict(echo_crops)
     card_data = []
     for i, single_result in enumerate(batch_results):
         raw_texts = single_result['rec_texts'] if isinstance(single_result, dict) and 'rec_texts' in single_result else []
@@ -184,6 +184,6 @@ def range_test(start, end):
                 print(f"  • {item['stat']}: {item['value']}")
 
 if __name__ == "__main__":
-    main()
-    #batch_test(40)
-    #range_test(41,50)
+    #main()
+    #batch_test(50)
+    range_test(38,43)

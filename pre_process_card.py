@@ -1,10 +1,10 @@
 import cv2
 
-def preprocess_for_ocr(crop):
+def preprocess_for_ocr(crop, factor = 2.0):
     greyscale = cv2.cvtColor(crop, cv2.COLOR_BGR2GRAY)
-    upscaled = cv2.resize(greyscale, (0,0), fx=2.0,fy=2.0, interpolation=cv2.INTER_CUBIC) 
-    brightened = cv2.convertScaleAbs(upscaled, alpha=1.4, beta=-15)
-    output =cv2.cvtColor(brightened, cv2.COLOR_GRAY2BGR)
+    brightened = cv2.convertScaleAbs(greyscale, alpha=1.4, beta=-15)
+    upscaled = cv2.resize(brightened, (0,0), fx=factor,fy=factor, interpolation=cv2.INTER_CUBIC) 
+    output =cv2.cvtColor(upscaled, cv2.COLOR_GRAY2BGR)
 
     return output
 
